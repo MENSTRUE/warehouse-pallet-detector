@@ -1,0 +1,34 @@
+{
+  "Day57_WarehousePallet/Pallets_warehouse.v1-warehouse.yolov8__unzipped": {
+    "classes": [
+      "pallet"
+    ],
+    "mapping": {
+      "pallet": "pallet"
+    },
+    "removed_overlap_with_primary": 5,
+    "status": "dievaluasi",
+    "images": 612,
+    "detection": {
+      "mAP50_95": 0.2322550256194864,
+      "mAP50": 0.44686363977277693,
+      "precision": 0.5566264536241992,
+      "recall": 0.5220676627168126
+    },
+    "counting": {
+      "mae": 6.678104575163399,
+      "rmse": 21.955428706203907,
+      "bias": -3.8480392156862746,
+      "exact_match": 0.08660130718954248,
+      "within_1": 0.6879084967320261
+    }
+  },
+  "Day57_WarehousePallet/Warehouse Pallet.v3i.yolov8__unzipped": {
+    "classes": [
+      "Barcode",
+      "Box"
+    ],
+    "mapping": {},
+    "status": "skipped_incompatible_taxonomy"
+  }
+}

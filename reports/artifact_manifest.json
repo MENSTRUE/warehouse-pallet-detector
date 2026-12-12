@@ -1,0 +1,192 @@
+[
+  {
+    "path": "assets/examples/external0_predictions.png",
+    "bytes": 1879360,
+    "sha256": "e18ef58a20944b57f1675ef327107cca1905d12298ec07d89a5c489151bcdfe1"
+  },
+  {
+    "path": "assets/examples/ground_truth_samples.png",
+    "bytes": 2352954,
+    "sha256": "4a0af58dee8aa57ca010eeccef81db7c46117070839f495680a305fd970e21da"
+  },
+  {
+    "path": "assets/examples/test_random_predictions.png",
+    "bytes": 2429876,
+    "sha256": "b6a8475f507a73ccfc6dbfdf912b0a77a9e8b91c19a65b48741c228bffba760d"
+  },
+  {
+    "path": "assets/examples/test_worst_cases.png",
+    "bytes": 2434006,
+    "sha256": "942e5d92cdd6407a85e7fb422e9c5bdec0af16a586997e6f2caa655d4692eed2"
+  },
+  {
+    "path": "assets/plots/01_dataset_overview.png",
+    "bytes": 56359,
+    "sha256": "3bcec7f325b7076cd582786419213ed3d8915db3257f060641bdac9314d4ac75"
+  },
+  {
+    "path": "assets/plots/02_threshold_selection.png",
+    "bytes": 32402,
+    "sha256": "c4de0b6121ea793dcb0795350ac65554096a3e465e1af03e3a19ff89959797db"
+  },
+  {
+    "path": "assets/plots/03_count_scatter.png",
+    "bytes": 38703,
+    "sha256": "cb2e37c7c96715dde7b4fd17423b4c75a0b41097a8c4f1e3e74f14cb9da1b55e"
+  },
+  {
+    "path": "assets/plots/test_BoxF1_curve.png",
+    "bytes": 153757,
+    "sha256": "b27628200f91821ad650e24398c801c94a46378ad27c479f941dcccbfe60bcfd"
+  },
+  {
+    "path": "assets/plots/test_BoxPR_curve.png",
+    "bytes": 122481,
+    "sha256": "41da38f8e8cc4859bdc5b888c03213e40050b1cc00f8b9ffc5752c0bacb9b85e"
+  },
+  {
+    "path": "assets/plots/test_BoxP_curve.png",
+    "bytes": 137921,
+    "sha256": "c37422184a47f791db745214dd1aee47bea4d70536b05793845d2346b8b0c968"
+  },
+  {
+    "path": "assets/plots/test_BoxR_curve.png",
+    "bytes": 141624,
+    "sha256": "9866e8d7a5f2f43956438ed46d245c78e4a5be9871ce6d33c265338347f085d5"
+  },
+  {
+    "path": "assets/plots/test_confusion_matrix.png",
+    "bytes": 118266,
+    "sha256": "0fa6c087ea42d8b8f9dfb4f76201fa1e4ee6cce6fcd5a230d72fff91d53402a4"
+  },
+  {
+    "path": "assets/plots/test_confusion_matrix_normalized.png",
+    "bytes": 113707,
+    "sha256": "600a9c2d99804bb9586ababfdb212acbc63f356af9acea810b30b48ae20220e9"
+  },
+  {
+    "path": "assets/plots/yolo11n_training_curves.png",
+    "bytes": 296805,
+    "sha256": "a4dbb4947fbf55881a9f77c68db1019f29111a60fe5556990501db2f53394e66"
+  },
+  {
+    "path": "assets/plots/yolov8n_training_curves.png",
+    "bytes": 279555,
+    "sha256": "3f171e8c7d16ac39512c5cd53b3212eb32a763149b4492f82d2d702bcf96e473"
+  },
+  {
+    "path": "docs/en/model_card.md",
+    "bytes": 1470,
+    "sha256": "daf3a80513b12566cb6b986f8083139e3813655e3ffb5cae9929e35f8825dede"
+  },
+  {
+    "path": "docs/id/model_card.md",
+    "bytes": 1477,
+    "sha256": "98c456cc364c9453fa7f3b274c762a8add1d6373e38872274a85501f40ce3245"
+  },
+  {
+    "path": "models/model_metadata.json",
+    "bytes": 408,
+    "sha256": "a45c793f68434946682f8bce5012945352d86afbdce5d603094d1d0f310b7fb1"
+  },
+  {
+    "path": "models/pallet_detector.onnx",
+    "bytes": 10624972,
+    "sha256": "92d500750fbc93b831116cb72bc23c11a8e2cf7ac4754cee7d6d97565749c647"
+  },
+  {
+    "path": "models/yolo11n_best.pt",
+    "bytes": 5510234,
+    "sha256": "b539d6793158e7dc0dd03a74b5dddf409c5ebad2fb0d9f807c70450915760a20"
+  },
+  {
+    "path": "models/yolov8n_best.pt",
+    "bytes": 6508522,
+    "sha256": "da6e9bb0b565de151ba7c32ce016bdc2fe3ac4bbddafbb01f63325ab440d2f47"
+  },
+  {
+    "path": "reports/count_error_by_density.csv",
+    "bytes": 94,
+    "sha256": "715abcbeab897f24b05eb4149705ad2819a6befaaf5e2f7df1c819a38db48fe7"
+  },
+  {
+    "path": "reports/dataset_audit.json",
+    "bytes": 1203,
+    "sha256": "a9f91838900ea9c9240b4d3d813d718db9cdb89ec38d1a43df65da218d531ee8"
+  },
+  {
+    "path": "reports/experiment_config.json",
+    "bytes": 603,
+    "sha256": "fff68e43e860a81831f8f2bfcbf2289c83bc0428267559e0c751cfccb41c08dd"
+  },
+  {
+    "path": "reports/external_evaluation.json",
+    "bytes": 826,
+    "sha256": "ff74926bb557df52a80b93a2dc35bf737e12292ff11f6df929e976cd25b89c1f"
+  },
+  {
+    "path": "reports/leakage_audit.json",
+    "bytes": 166,
+    "sha256": "d8626322b9aec7a472cd89ce48e4ea31545aef5af74f99c4a3df8d7f773d5916"
+  },
+  {
+    "path": "reports/onnx_validation.json",
+    "bytes": 362,
+    "sha256": "56a3a822f9051f295ce2c4e634d55f1b9089f0f3da1ebeca73c65f136e05f2a3"
+  },
+  {
+    "path": "reports/recall_by_size.csv",
+    "bytes": 105,
+    "sha256": "94af5e11515a8aea26a946c1dc287f14fd38d37215eab909649c3814ceea9105"
+  },
+  {
+    "path": "reports/split_summary.csv",
+    "bytes": 146,
+    "sha256": "a2694e320ffff598394c58003e1727c5e72576226c9cb7616bb30ac0b1ccebce"
+  },
+  {
+    "path": "reports/test_metrics.json",
+    "bytes": 541,
+    "sha256": "5862f17fe1c6451e0d73cdad07e26f10fee7aea5e6eac3f2b6effd0681202e62"
+  },
+  {
+    "path": "reports/test_per_class.csv",
+    "bytes": 201,
+    "sha256": "21b3c0fd02ef580b4efbb5ceb96ed65a5d3d84f9875860fc7da2bc59b91e1aae"
+  },
+  {
+    "path": "reports/test_per_image.csv",
+    "bytes": 5765,
+    "sha256": "81e3ad83936892c3834f047d52db206c1cfc6373e88a26c096e77f3fbbf78e39"
+  },
+  {
+    "path": "reports/validation_comparison.csv",
+    "bytes": 232,
+    "sha256": "39cde89ae63fdcfe71669722354abc53c49a1d0c5ca4eef5f2d144b7a24e73c8"
+  },
+  {
+    "path": "reports/validation_selection.json",
+    "bytes": 276,
+    "sha256": "40d7ae7c702dae65c805340afd9821e5fa7aada41bde30f05b2198f73db6dc77"
+  },
+  {
+    "path": "reports/yolo11n_args.yaml",
+    "bytes": 1714,
+    "sha256": "f392ccf07b15ccfae281b29730d88a825ff7cf92f943c958af0371f2ded8c2a1"
+  },
+  {
+    "path": "reports/yolo11n_results.csv",
+    "bytes": 10128,
+    "sha256": "59caada5c82fcd7621af708b333cadb7d6a8232b05fd14c18890a10f5357e575"
+  },
+  {
+    "path": "reports/yolov8n_args.yaml",
+    "bytes": 1714,
+    "sha256": "6cd5335c22171cba24732a6ce15ad600850c8c5a8ae8c83a341c9df599c517a5"
+  },
+  {
+    "path": "reports/yolov8n_results.csv",
+    "bytes": 7860,
+    "sha256": "d7e9828157b678894dcde7809ed836de8650c0bb3d6eabd1e5a1411ad022ee3f"
+  }
+]

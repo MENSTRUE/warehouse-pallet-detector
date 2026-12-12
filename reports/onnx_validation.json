@@ -1,0 +1,13 @@
+{
+  "onnx_detection": {
+    "mAP50_95": 0.5163611505410157,
+    "mAP50": 0.7675019134186947,
+    "precision": 0.8494981711565539,
+    "recall": 0.6995062810412697
+  },
+  "count_agreement_with_pytorch": 1.0,
+  "size_mb": 10.624972,
+  "median_ms_cpu": 56.70521449997068,
+  "latency_scope": "forward ONNX CPU batch 1, tanpa pre/post-processing",
+  "passed": false
+}

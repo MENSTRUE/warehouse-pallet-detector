@@ -1,0 +1,12 @@
+{
+  "champion": "yolo11n",
+  "count_threshold": 0.49,
+  "val_count": {
+    "mae": 6.194805194805195,
+    "rmse": 13.145044990117295,
+    "bias": -0.2727272727272727,
+    "exact_match": 0.2077922077922078,
+    "within_1": 0.4675324675324675
+  },
+  "selected_on": "validation"
+}

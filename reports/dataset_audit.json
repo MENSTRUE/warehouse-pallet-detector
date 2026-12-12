@@ -1,0 +1,54 @@
+{
+  "Day57_WarehousePallet/Pallet Detection.v1i.yolov8__unzipped": {
+    "images": 1241,
+    "usable": 1241,
+    "sources": 517,
+    "original_splits": {
+      "train": 1086,
+      "val": 103,
+      "test": 52
+    },
+    "boxes_per_class": {
+      "pallet": 15222,
+      "ground": 1481
+    },
+    "empty_images": 9,
+    "issues": {},
+    "exact_duplicate_images": 0,
+    "sources_crossing_original_splits": 0
+  },
+  "Day57_WarehousePallet/Pallets_warehouse.v1-warehouse.yolov8__unzipped": {
+    "images": 1618,
+    "usable": 1618,
+    "sources": 617,
+    "original_splits": {
+      "train": 1422,
+      "val": 196
+    },
+    "boxes_per_class": {
+      "pallet": 12632
+    },
+    "empty_images": 0,
+    "issues": {},
+    "exact_duplicate_images": 18,
+    "sources_crossing_original_splits": 24
+  },
+  "Day57_WarehousePallet/Warehouse Pallet.v3i.yolov8__unzipped": {
+    "images": 790,
+    "usable": 790,
+    "sources": 741,
+    "original_splits": {
+      "train": 550,
+      "val": 160,
+      "test": 80
+    },
+    "boxes_per_class": {
+      "Barcode": 551,
+      "Box": 535
+    },
+    "empty_images": 73,
+    "issues": {},
+    "exact_duplicate_images": 0,
+    "sources_crossing_original_splits": 2
+  }
+}

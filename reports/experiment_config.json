@@ -1,0 +1,30 @@
+{
+  "config": {
+    "data_root": "/kaggle/input/datasets/wafabila/day-57-dataset",
+    "out_dir": "/kaggle/working/day57_warehouse_pallet",
+    "work_dir": "/kaggle/temp/day57",
+    "primary": "pallet detection",
+    "seed": 42,
+    "split": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "near_dup_bits": 4,
+    "imgsz": 640,
+    "epochs": 80,
+    "patience": 15,
+    "batch": 16,
+    "models": [
+      "yolov8n.pt",
+      "yolo11n.pt"
+    ]
+  },
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "ultralytics": "8.4.231",
+    "gpu": "Tesla T4",
+    "smoke_test": false
+  }
+}

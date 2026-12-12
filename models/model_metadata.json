@@ -1,0 +1,15 @@
+{
+  "task": "object_detection_and_counting",
+  "architecture": "yolo11n",
+  "classes": [
+    "ground",
+    "pallet"
+  ],
+  "imgsz": 640,
+  "preprocessing": "letterbox Ultralytics, RGB, /255",
+  "nms_iou": 0.7,
+  "count_threshold": 0.49,
+  "dataset": "Day57_WarehousePallet/Pallet Detection.v1i.yolov8__unzipped",
+  "library_license": "Ultralytics: AGPL-3.0 (atau lisensi enterprise)",
+  "smoke_test": false
+}
